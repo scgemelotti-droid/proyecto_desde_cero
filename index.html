@@ -25,6 +25,13 @@
 
     <body>
 
+          <div id="clima">
+    Cargando clima...
+  </div>
+
+  <p id="fecha"></p>
+
+
           <header class="header">
         <p class="header_logo">
             <a href="./index.html">Fede Taxi Nautico</a>
@@ -47,6 +54,14 @@
 
 
   <main>
+
+    <!-- 🛒 Carrito -->
+<section id="carrito">
+  <h2>Tu carrito</h2>
+  <div id="contenedor-carrito"></div>
+  <div id="acciones-carrito"></div>
+</section>
+
     <h1>Bienvenidos! </h1>
     <h2 class="h2-experiencia">Experiencia Náutica en el Delta</h2>
      <section class="imagen-destacada">
@@ -118,7 +133,7 @@
         <section class="productos-home">
             <h2>Nuestros productos estrella¡</h2>
 
-             <div class="contenedor-tarjetas">
+            <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
                 <article class="tarjeta-producto">
                     <img src="./img/foto.jpg.jpg" alt="Paseo en lancha por el Delta"/>
                     <h3>producto 1</h3>
@@ -180,6 +195,11 @@
     <div class="boton-home">
   <a href="./index.html">🏠 Home</a>
 </div>
+
+<script src="./js/clima.js"></script>
+
+<script type="module" src="./js/carrito.js"></script>
+
 
 
 </body>
